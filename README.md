@@ -40,7 +40,7 @@ An instant payment and digital wallet simulation built with Java and Spring Boot
 
 The project explores financial transaction processing, data consistency, and secure REST API development.
 
-**Status:** In development.
+**Status:** Completed.
 
 ---
 
