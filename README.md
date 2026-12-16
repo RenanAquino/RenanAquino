@@ -10,6 +10,22 @@ Currently, I'm focused on improving my backend engineering skills through practi
 
 ---
 
+### 🚀 What I'm Building
+
+**[Truveno](https://github.com/Truveno)**
+
+Founder and lead developer of **Truveno**, an open-source social network focused on privacy, security, user autonomy, and digital freedom.
+
+The goal is to build a social platform where users have real control over their data, content, and digital interactions.
+
+I'm currently developing the backend, focusing on a secure, scalable, and well-structured architecture using Java and Spring Boot.
+
+**Status:** Early Development.
+
+**[Explore the project →](https://github.com/Truveno/backend)**
+
+---
+
 ### 🛠️ Tech Stack
 
 **Backend**
@@ -29,18 +45,6 @@ Currently, I'm focused on improving my backend engineering skills through practi
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-### 🚀 What I'm Building
-
-**[InstantPay](https://github.com/RenanAquino/instantpay)**
-
-An instant payment and digital wallet simulation built with Java and Spring Boot.
-
-The project explores financial transaction processing, data consistency, and secure REST API development.
-
-**Status:** Completed.
 
 ---
 
