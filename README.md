@@ -2,27 +2,28 @@
 
 **Java Backend Developer | Spring Boot**
 
-I'm a developer focused on backend development with Java and the Spring ecosystem.
+I'm a backend developer focused on Java and the Spring ecosystem.
 
 I enjoy building REST APIs, designing backend systems, and exploring software architecture, databases, and application security.
 
-Currently, I'm focused on improving my backend engineering skills through practical projects and real-world challenges.
-
 ---
 
-### 🚀 What I'm Building
+### 🚀 Featured Project — Truveno
 
 **[Truveno](https://github.com/Truveno)**
 
-Founder and lead developer of **Truveno**, an open-source social network focused on privacy, security, user autonomy, and digital freedom.
+**Founder & Lead Backend Developer**
 
-The goal is to build a social platform where users have real control over their data, content, and digital interactions.
+Truveno is an open-source, privacy-first social network built around user autonomy, security, and digital freedom.
 
-I'm currently developing the backend, focusing on a secure, scalable, and well-structured architecture using Java and Spring Boot.
+The project aims to create a different kind of social platform, where users have greater control over their data, content, and digital interactions.
 
-**Status:** Early Development.
+I'm leading the development of its backend, designing the architecture and implementing its core systems with Java and Spring Boot.
 
-**[Explore the project →](https://github.com/Truveno/backend)**
+**Current Status:** Early Development
+
+**[Explore Truveno Organization →](https://github.com/Truveno)**  
+**[View Backend Repository →](https://github.com/Truveno/backend)**
 
 ---
 
